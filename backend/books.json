@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "1782226829869",
+    "title": "Shatter me",
+    "author": "Tahereh mafi",
+    "rating": 4,
+    "isRead": true
+  },
+  {
+    "_id": "1782226860003",
+    "title": "Harry Potter",
+    "author": "J.K Rowling",
+    "rating": 4,
+    "isRead": true
+  },
+  {
+    "_id": "1782226912708",
+    "title": "Twisted series",
+    "author": "Ana Huang",
+    "rating": 4,
+    "isRead": true
+  },
+  {
+    "_id": "1782226968436",
+    "title": "Powerless",
+    "author": "Lauren Roberts",
+    "rating": 0,
+    "isRead": false
+  }
+]
